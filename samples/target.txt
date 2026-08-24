@@ -1,0 +1,1 @@
+This is called the block reward, and it's an exception to our usual rules about whether or not to accept transactions.

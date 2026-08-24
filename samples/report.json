@@ -1,0 +1,55 @@
+{
+  "target_text": "This is called the block reward, and it's an exception to our usual rules about whether or not to accept transactions.",
+  "audio": {
+    "reference": {
+      "sample_rate": 32000,
+      "duration_seconds": 7.05,
+      "peak_dbfs": -7.74,
+      "rms_dbfs": -21.72,
+      "clipped_samples": 0
+    },
+    "original": {
+      "sample_rate": 32000,
+      "duration_seconds": 6.47,
+      "peak_dbfs": -6.17,
+      "rms_dbfs": -21.15,
+      "clipped_samples": 0
+    },
+    "zero_shot": {
+      "sample_rate": 32000,
+      "duration_seconds": 6.98,
+      "peak_dbfs": -5.8,
+      "rms_dbfs": -23.41,
+      "clipped_samples": 0
+    },
+    "fine_tuned": {
+      "sample_rate": 32000,
+      "duration_seconds": 7.22,
+      "peak_dbfs": -7.06,
+      "rms_dbfs": -22.42,
+      "clipped_samples": 0
+    }
+  },
+  "speaker_similarity": {
+    "reference_vs_original": 0.9269,
+    "zero_shot_vs_original": 0.6273,
+    "fine_tuned_vs_original": 0.8812,
+    "zero_shot_vs_reference": 0.6418,
+    "fine_tuned_vs_reference": 0.8844,
+    "fine_tuning_delta_vs_original": 0.2539
+  },
+  "asr": {
+    "original": {
+      "text": "This is called the Block Reward, and it's an exception to our usual rules about whether or not to accept transactions.",
+      "wer": 0.0
+    },
+    "zero_shot": {
+      "text": "This is called the Block Reward, and it's an exception to our usual rules about whether or not to accept transactions.",
+      "wer": 0.0
+    },
+    "fine_tuned": {
+      "text": "This is called the block reward and it's an exception to our usual rules about whether or not to accept transactions.",
+      "wer": 0.0
+    }
+  }
+}

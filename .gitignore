@@ -1,0 +1,24 @@
+# Upstream GPT-SoVITS clone (clone separately — see README)
+GPT-SoVITS/
+
+# Source media & separation stems (not redistributed)
+*.mp3
+*.srt
+separated/
+
+# Local dataset build artifacts (regenerate with build_dataset.py)
+dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
